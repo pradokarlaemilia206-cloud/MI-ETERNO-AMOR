@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MI ETERNO AMOR</title>
+  <link rel="stylesheet" href="Carta1.css">
+</head>
+<body>
+  <main class="scene">
+    <article class="card" id="card">
+      <header>
+        <div class="heart">❤</div>
+        <div>
+          <h1>¿PORQUE TU?</h1>
+          <p class="lead">Para expresarte lo que siempre te eh querido decir</p>
+        </div>
+      </header>
+
+      <section class="envelope">
+        <div class="flap"></div>
+        <div class="body">
+          <div class="message" id="message">
+            <p>Mi amor,</p>
+            <p>Cada día contigo es un regalo: tu risa, tu fuerza y esa forma tan tuya de ver el mundo me hacen querer ser mejor. Gracias por acompañarme, por los abrazos que curan y por creer en nosotros.</p>
+            <p>Te amo más de lo que estas palabras alcanzan a decir. Siempre tuyo,</p>
+            <p><strong>— [Tu ANGEL]</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <div class="controls">
+        <button class="btn" id="toggle">Abrir carta</button>
+        <button class="btn btn--ghost" id="reset">Cerrar</button>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    const card = document.getElementById('card');
+    const toggle = document.getElementById('toggle');
+    const reset = document.getElementById('reset');
+
+    toggle.addEventListener('click', ()=>{
+      card.classList.add('open');
+      toggle.textContent = 'Carta abierta';
+      toggle.disabled = true;
+    });
+
+    reset.addEventListener('click', ()=>{
+      card.classList.remove('open');
+      toggle.textContent = 'Abrir carta';
+      toggle.disabled = false;
+    });
+  </script>
+</body>
+</html>
